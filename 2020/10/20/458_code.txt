@@ -1,0 +1,1 @@
+﻿//uva458 #include <iostream> #include <algorithm> #include <stdio.h> #include <iomanip> using namespace std; int main(){ 	string input; 	while(getline(cin,input)){ 		for(int i = 0;i < input.length();i++) 			input[i] -= 7; 		for(int i = 0;i < input.length();i++) 			cout<<input[i]; 		cout<<endl; 	} }
